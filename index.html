@@ -1,0 +1,246 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#121214]">
+    <header>
+        <nav class="flex justify-around items-center h-[71px] bg-black">
+            <ul class="flex gap-9 items-center">
+                <li><img width="97px" src="IMAGE.png" alt=""></li>
+                <li><a class="text-[#A6A8AD]" href="#">Sounds</a></li>
+                <li><a class="text-[#A6A8AD]" href="#">Skills</a></li>
+                <li><a class="text-[#A6A8AD]" href="#">Plugins</a></li>
+                <li><a class="text-[#A6A8AD]" href="#">Studio</a></li>
+                <li><a class="text-[#A6A8AD]" href="#">Community</a></li>
+                <li><a class="text-[#A6A8AD]" href="#">Blog</a></li>
+                <li><a class="text-[#A6A8AD]" href="#">Pricing</a></li>
+            </ul>
+            <button class="bg-white rounded-3x1 text-black p-3 ">sign up</button>
+        </nav>
+        <div class=" pl-[60px] pt[150px] h-[744px]  " style="background: url(no\ re.png) no-repeat center/cover;">
+            <h2 class=" text-[72px] pt-[110px] mb-[15px] font-bold text-white">
+                Step into the <br>
+                producer’s <br>
+                playground
+            </h2>
+            <p class="  text-white mb-[15px]">
+                Explore the world’s best sample library and an <br> unmatched marketplace of plugins and DAWs.
+            </p>
+            <button class="p-5 rounded-xl text-white bg-[#0033ff]">Try free</button>
+        </div>  
+    </header>
+
+
+    
+        <h1 class="text-white">About Catalog</h1>
+
+        <main>
+            <div class="text-white mt-50 ml-10">
+                  <h2  >A catalog so deep, it’s dangerous.</h2>
+                  <p class="mt-10">Expertly created and curated samples in any style <br> imaginable. Start swimming in sound.</p>
+                  <button class="p-5 rounded-xl text-white bg-[#0033ff] mt-5">Explore Sounds</button>
+                  <div class="ml-60">
+                    <img  src="IMAGE (2).png" alt="">  
+                  </div>   
+            </div>
+           
+
+        </main>
+   
+</body>
+
+</html> -->
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Splice Official Assets Layout</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0b0b0d;
+    }
+  </style>
+</head>
+<body class="text-white antialiased flex flex-col items-center justify-start min-h-screen">
+
+  <!-- Main Canvas Container -->
+  <div class="w-full max-w-[1200px] bg-[#121214] min-h-screen relative shadow-2xl border-x border-gray-900">
+
+    <!-- ================= 1. HEADER / NAVBAR ================= -->
+    <header class="w-full h-[65px] bg-[#121214] px-10 flex items-center justify-between border-b border-gray-800/80 sticky top-0 z-50">
+      <div class="flex items-center gap-8">
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-2">
+          <svg class="w-5 h-5 text-white fill-current" viewBox="0 0 24 24">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+          </svg>
+          <span class="font-extrabold text-lg tracking-tight">splice</span>
+        </a>
+
+        <!-- Nav menu -->
+        <nav class="hidden md:flex items-center gap-6 text-[13px] text-gray-400 font-medium">
+          <a href="#" class="hover:text-white transition">Sounds</a>
+          <a href="#" class="hover:text-white transition">Skills</a>
+          <a href="#" class="hover:text-white transition">Plugins</a>
+          <a href="#" class="hover:text-white transition">Studio</a>
+          <a href="#" class="hover:text-white transition">Community</a>
+          <a href="#" class="hover:text-white transition">Blog</a>
+          <a href="#" class="hover:text-white transition">Pricing</a>
+        </nav>
+      </div>
+
+      <button class="bg-white text-black hover:bg-gray-200 text-xs font-semibold px-5 py-2 rounded-full transition">
+        Sign up
+      </button>
+    </header>
+
+    <!-- ================= 2. HERO SECTION ================= -->
+    <section class="relative w-full h-[540px] overflow-hidden bg-black flex items-center">
+      <!-- Background Hero Image -->
+      <img src="no re.png" 
+           alt="Hero Background Studio" 
+           class="absolute inset-0 w-full h-full object-cover object-center opacity-85" />
+
+      <div class="relative z-10 max-w-[1100px] w-full mx-auto px-12">
+        <h1 class="text-5xl md:text-6xl font-extrabold leading-[1.1] tracking-tight mb-4 max-w-md drop-shadow-md">
+          Step into the<br>producer’s<br>playground
+        </h1>
+        <p class="text-gray-200 text-sm max-w-md mb-8 leading-relaxed drop-shadow-sm font-medium">
+          Explore the world’s best sample library and an unmatched marketplace of plugins and DAWs.
+        </p>
+        <div>
+          <button class="bg-[#0033ff] hover:bg-blue-700 text-white font-semibold text-xs px-6 py-3 rounded-full transition shadow-lg">
+            Try free
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Title Divider -->
+    <div class="w-full text-center py-10">
+      <h3 class="text-sm tracking-wider text-gray-300 font-medium">About Catalog</h3>
+    </div>
+
+    <!-- ================= 3. ABOUT CATALOG SECTION ================= -->
+    <section class="max-w-[1100px] mx-auto px-12 grid grid-cols-1 md:grid-cols-2 gap-8 items-center mb-16">
+      
+      <!-- Text Left -->
+      <div>
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4 leading-tight">
+          A catalog so deep,<br>it’s dangerous.
+        </h2>
+        <p class="text-gray-400 text-xs sm:text-sm max-w-xs mb-6 leading-relaxed">
+          Expertly created and curated samples in any style imaginable. Start swimming in sound.
+        </p>
+        <button class="bg-[#0033ff] hover:bg-blue-700 text-white text-xs font-medium px-5 py-2.5 rounded-full transition">
+          Explore Sounds
+        </button>
+      </div>
+
+      <!-- Right Graphic Image Container (580 x 386) -->
+      <div class="relative flex flex-col items-center">
+        <div class="w-full max-w-[580px] border-2 border-[#0055ff] rounded-sm p-1 bg-[#121214] shadow-2xl">
+          <img src="IMAGE (2).png" 
+               alt="Catalog Cards Graphic" 
+               class="w-full h-auto object-cover rounded-sm" />
+        </div>
+
+        <!-- Dimension Badge -->
+        <div class="mt-4 bg-[#0055ff] text-white font-bold text-sm px-6 py-1.5 rounded-lg shadow-md">
+          580 × 386
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ================= 4. WORKFLOW SECTION ================= -->
+    <section class="max-w-[1100px] mx-auto px-12 grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-20">
+      
+      <!-- Left Graphic Image -->
+      <div class="flex justify-center items-center">
+        <img src="IMAGE (12).png" 
+             alt="Workflow DAW and Splice App Graphic" 
+             class="w-full max-w-[480px] h-auto object-contain" />
+      </div>
+
+      <!-- Right Text -->
+      <div class="pl-2">
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4 leading-tight">
+          A workflow that<br>actually flows.
+        </h2>
+        <p class="text-gray-400 text-xs sm:text-sm leading-relaxed mb-6 max-w-sm">
+          Preview samples in your track's key and tempo, drag and drop sounds into your DAW, and organize your favorite samples, MIDI and presets in one place.
+        </p>
+        <button class="bg-[#0033ff] hover:bg-blue-700 text-white text-xs font-medium px-6 py-2.5 rounded-full transition">
+          Workflow
+        </button>
+      </div>
+
+    </section>
+
+    <!-- ================= 5. TESTIMONIALS SECTION ================= -->
+    <section class="max-w-[1100px] mx-auto px-12 grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+      
+      <!-- Card 1: Andrew Huang -->
+      <div class="bg-white text-black rounded-xl p-8 flex flex-col items-center text-center justify-between min-h-[310px] shadow-lg">
+        <img src="IMAGE (8).png" 
+             alt="Andrew Huang" 
+             class="w-28 h-28 rounded-full object-cover mb-4 border border-gray-100 shadow-sm" />
+        <p class="text-xs font-medium text-gray-800 leading-relaxed max-w-[220px]">
+          I can always find what I'm looking for on Splice, whether it's the exact sound I want or just a bit of inspiration.
+        </p>
+        <span class="text-[10px] text-gray-400 font-semibold tracking-wider mt-4 uppercase">Andrew Huang</span>
+      </div>
+
+      <!-- Card 2: KSHMR -->
+      <div class="bg-white text-black rounded-xl p-8 flex flex-col items-center text-center justify-between min-h-[310px] shadow-lg">
+        <img src="IMAGE (10).png" 
+             alt="KSHMR" 
+             class="w-28 h-28 rounded-full object-cover mb-4 border border-gray-100 shadow-sm" />
+        <p class="text-xs font-medium text-gray-800 leading-relaxed max-w-[220px]">
+          Finally a way to buy plugins that works. By paying a little at a time, producers can get legit access to the top VSTs.
+        </p>
+        <span class="text-[10px] text-gray-400 font-semibold tracking-wider mt-4 uppercase">KSHMR</span>
+      </div>
+
+      <!-- Card 3: Kesha Lee -->
+      <div class="bg-white text-black rounded-xl p-8 flex flex-col items-center text-center justify-between min-h-[310px] shadow-lg">
+        <img src="IMAGE (11).png" 
+             alt="Kesha Lee" 
+             class="w-28 h-28 rounded-full object-cover mb-4 border border-gray-100 shadow-sm" />
+        <p class="text-xs font-medium text-gray-800 leading-relaxed max-w-[220px]">
+          It's been fun to dive into Splice's creator community and explore tools that support my own creative process.
+        </p>
+        <span class="text-[10px] text-gray-400 font-semibold tracking-wider mt-4 uppercase">Kesha Lee</span>
+      </div>
+
+    </section>
+
+    <!-- ================= 6. FOOTER ================= -->
+    <footer class="w-full bg-[#242b35] py-4 px-12 border-t border-gray-800 text-[11px] text-gray-400 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <p>© 2026 Splice.com All Rights Reserved</p>
+      <div class="flex gap-6 text-gray-300">
+        <a href="#" class="hover:text-white transition">Terms of Use</a>
+        <a href="#" class="hover:text-white transition">Privacy Policy</a>
+        <a href="#" class="hover:text-white transition">Jobs</a>
+        <a href="#" class="hover:text-white transition">Contact</a>
+        <a href="#" class="hover:text-white transition">Help</a>
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>
